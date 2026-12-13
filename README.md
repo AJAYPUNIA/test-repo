@@ -7,7 +7,7 @@ A simple test project.
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/test-repo.git
+git clone https://github.com/AJAYPUNIA/test-repo.git
 cd test-repo
 ```
 
